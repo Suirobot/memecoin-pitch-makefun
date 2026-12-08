@@ -15,11 +15,12 @@ const OUT = "/output/entry.txt";
 // The pitch, beat by beat: the coin's name and its one absurd
 // property first (a memory too short to hold a grudge), then
 // what that property does to its market history, then the
-// deadpan payoff — forgetting is reframed as conviction.
+// deadpan payoff, phrased as an investor promise — an asset
+// that cannot remember a crash cannot panic-sell, ever.
 const PARTS = [
   "$GOLDFISH: the only coin with a three-second memory —",
   "it has forgotten every crash,",
-  "which makes it the market's last true optimist.",
+  "so it has never once panic-sold, and never will.",
 ];
 const LINE = PARTS.join(" ");
 
